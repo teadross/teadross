@@ -49,14 +49,13 @@
 
 ## Repositories
 
-| Repository | Description |
-| :--- | :--- |
-| [teadross.github.io](https://github.com/teadross/teadross.github.io) | Personal academic & engineering homepage built with Jekyll on GitHub Pages |
-| [climb-robot-service](https://github.com/teadross/climb-robot-service) | Climbing assistant system featuring real-time video motion analysis, web crawler, and hybrid multi-hop RAG QA |
-| [WSS-Clos-Network-Simulation](https://github.com/teadross/WSS-Clos-Network-Simulation) | Simulation suite for WSS-Clos and TWC-WSS-Clos optical switching networks |
-| [Analytical-Model-for-WSS-Clos](https://github.com/teadross/Analytical-Model-for-WSS-Clos) | Analytical blocking probability model for WSS-Clos networks |
-| [Analytical-Model-for-TWC-WSS-Clos](https://github.com/teadross/Analytical-Model-for-TWC-WSS-Clos) | Analytical blocking probability model for TWC-WSS-Clos networks |
-| [Clos-Erlang-MC](https://github.com/teadross/Clos-Erlang-MC) | Analytical blocking model for multi-cast WSS-Clos networks |
+| Repository | Category | Description |
+| :--- | :--- | :--- |
+| [teadross.github.io](https://github.com/teadross/teadross.github.io) | Homepage | Personal academic & engineering website built with native Jekyll on GitHub Pages, featuring bilingual switching and automated Scholar/Patents metrics sync |
+| [climb-robot-service](https://github.com/teadross/climb-robot-service) | AI Application | Climbing assistant system integrating real-time video motion coaching, textbook crawling, and hybrid BM25 + FAISS multi-hop RAG QA |
+| [WSS-Clos-Network-Simulation](https://github.com/teadross/WSS-Clos-Network-Simulation) | Research (JLT '22) | Event-driven Java simulator for WSS-Clos all-optical switching networks covering no, partial, and full wavelength conversion |
+| [Analytical-Model-for-WSS-Clos](https://github.com/teadross/Analytical-Model-for-WSS-Clos) | Research (JLT '22) | Reduced-load probabilistic analytical model for blocking probability in WSS-Clos networks without wavelength conversion |
+| [Analytical-Model-for-TWC-WSS-Clos](https://github.com/teadross/Analytical-Model-for-TWC-WSS-Clos) | Research (JLT '22) | Link-level Erlang-B reduced-load analytical model for blocking probability in TWC-equipped WSS-Clos networks |
 
 ---
 
